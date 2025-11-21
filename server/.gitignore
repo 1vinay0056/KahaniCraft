@@ -1,0 +1,40 @@
+# Node modules (sabse important)
+node_modules/
+
+# Environment files (yahi pe OPENAI_API_KEY, DB_URI, etc. rahenge)
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Debug / profiler files
+*.pid
+*.seed
+*.pid.lock
+
+# Build / compiled output (agar tum backend build karte ho)
+dist/
+build/
+
+# Coverage reports (agar tests run karte ho)
+coverage/
+
+# OS / editor specific files
+.DS_Store
+Thumbs.db
+
+# VS Code settings (optional, agar share nahi karna chahte)
+.vscode/
+.idea/
+
+# Temporary files
+tmp/
+temp/
